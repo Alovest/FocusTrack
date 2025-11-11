@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "757311462807",
+    "project_id": "focustrack-99c17",
+    "storage_bucket": "focustrack-99c17.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:757311462807:android:38a1614e1f1723b60938d2",
+        "android_client_info": {
+          "package_name": "com.example.todsproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAa-FuuwVd3_Esd8lzVU_5dbQ8nF2HROB0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
